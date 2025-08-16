@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Esrat Meer — Bridal Makeup Artist & Beauty Creator</title>
+
+  <!-- Canonical & robots -->
+  <link rel="canonical" href="https://www.esratmeer.com/">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+
+  <!-- Meta -->
+  <meta name="description" content="Discover signature bridal glam by Esrat Meer — beauty creator from Bangladesh. View portfolio, shop curated products, and book your date.">
+  <meta name="author" content="Esrat Meer">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:site_name" content="Esrat Meer">
+  <meta property="og:title" content="Esrat Meer — Bridal Makeup Artist & Beauty Creator">
+  <meta property="og:description" content="Signature bridal glam, tutorials & shoppable looks.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.esratmeer.com/">
+  <meta property="og:image" content="https://i.imgur.com/0Q3xg4i.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Preconnect & fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@600;700&display=swap"></noscript>
+
+  <!-- Critical CSS -->
+  <style>
+    :root{
+      --bg:#fffdf9;
+      --paper:#ffffff;
+      --ink:#131517;
+      --muted:#666a73;
+      --brand:#C84B80; /* rose berry */
+      --brand-2:#D8AE7E; /* soft gold */
+      --ring:rgba(200,75,128,.15);
+      --edge:#ece7df;
+    }
+    @media (prefers-color-scheme: dark){
+      :root{--bg:#0c0d0f;--paper:#141519;--ink:#F2F3F5;--muted:#A4A8B1;--edge:#1f2024;--ring:rgba(200,75,128,.25)}
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter, system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu}
+    img{max-width:100%;height:auto;vertical-align:middle}
+    a{color:var(--brand);text-decoration:none}
+    .container{width:min(1200px,92%);margin-inline:auto}
+    .section{padding:90px 0}
+    .brandLogo{font-family:"Playfair Display",serif;font-weight:700;letter-spacing:.3px}
+    /* NAV */
+    .nav{position:sticky;top:0;z-index:100;background:color-mix(in oklab, var(--paper) 68%, transparent);
+      backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid var(--edge)}
+    .nav .row{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .nav a{color:var(--ink)}
+    .navlinks{display:flex;gap:18px;align-items:center}
+    .btn{display:inline-flex;align-items:center;gap:.6rem;padding:.78rem 1.1rem;border-radius:14px;border:1px solid var(--edge);background:var(--paper);color:var(--ink);font-weight:600}
+    .btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:0;box-shadow:0 14px 28px -16px var(--ring)}
+    .btn.ghost{background:transparent;border-color:color-mix(in oklab,var(--brand) 35%,transparent);color:var(--brand)}
+    /* HERO */
+    .hero{position:relative;overflow:hidden}
+    .hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+    @media (max-width: 980px){.hero .grid{grid-template-columns:1fr}}
+    .eyebrow{display:inline-flex;align-items:center;gap:.5rem;padding:.4rem .7rem;border-radius:999px;border:1px dashed var(--edge);color:var(--muted);font-size:.9rem}
+    .display{font-family:"Playfair Display",serif;letter-spacing:.3px;line-height:1.06;margin:.4rem 0 0;font-size:clamp(2rem,3.6vw,3.2rem)}
+    .lead{color:var(--muted);font-size:1.05rem}
+    .statbar{display:flex;gap:22px;margin-top:16px}
+    .stat{display:flex;flex-direction:column}
+    .num{font-weight:800;font-size:1.4rem}
+    .heroCard{border-radius:22px;overflow:hidden;border:1px solid var(--edge);background:var(--paper);box-shadow:0 16px 40px -28px var(--ring)}
+    .heroCard .top{position:relative;aspect-ratio:4/3;overflow:hidden}
+    .heroCard .top img{width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
+    .ribbon{position:absolute;left:12px;top:12px;background:#000000b0;color:#fff;padding:.35rem .6rem;border-radius:999px;font-size:.86rem}
+    /* GRID */
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    @media(max-width:980px){.grid-2,.grid-3{grid-template-columns:1fr}}
+    /* CARD */
+    .card{background:var(--paper);border:1px solid var(--edge);border-radius:18px;box-shadow:0 16px 40px -34px var(--ring)}
+    .pad{padding:18px}
+    .hover{transition:transform .25s ease, box-shadow .25s ease}
+    .hover:hover{transform:translateY(-6px);box-shadow:0 24px 60px -30px var(--ring)}
+    /* SHOP MINI */
+    .price{font-weight:800}
+    .pill{display:inline-flex;gap:.4rem;align-items:center;padding:.35rem .6rem;border-radius:999px;border:1px solid var(--edge);color:var(--muted);font-size:.86rem}
+    .add{display:flex;gap:10px;align-items:center}
+    /* BEFORE/AFTER SLIDER */
+    .ba{position:relative;overflow:hidden;border-radius:16px;border:1px solid var(--edge)}
+    .ba img{display:block;width:100%;height:auto}
+    .ba input{position:absolute;inset:0;opacity:0;width:100%}
+    .ba .after,.ba .before{position:absolute;inset:0;top:0;left:0}
+    .ba .after{clip-path:inset(0 0 0 0)}
+    .ba .before{clip-path:inset(0 50% 0 0)}
+    .ba .handle{position:absolute;top:0;bottom:0;width:2px;background:var(--ink);left:50%;transform:translateX(-1px)}
+    /* ACCORDION */
+    details{border:1px solid var(--edge);border-radius:14px;padding:14px;background:var(--paper)}
+    details+details{margin-top:10px}
+    summary{cursor:pointer;font-weight:600;list-style:none}
+    /* Reveal */
+    .reveal{opacity:0;transform:translateY(12px);transition:opacity .5s ease,transform .5s ease}
+    .reveal.show{opacity:1;transform:none}
+    /* Footer */
+    footer{border-top:1px solid var(--edge);padding:26px 0;color:var(--muted);text-align:center}
+    /* Accessibility */
+    @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+  </style>
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Esrat Meer",
+   "jobTitle":"Makeup Artist & Beauty Creator","url":"https://www.esratmeer.com/",
+   "image":"https://i.imgur.com/0Q3xg4i.jpeg",
+   "sameAs":["https://www.youtube.com/@esratmeer","https://www.instagram.com/esratmeer00/","https://www.facebook.com/esratmeer"],
+   "address":{"@type":"PostalAddress","addressCountry":"Bangladesh"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"Esrat Meer",
+   "url":"https://www.esratmeer.com/",
+   "potentialAction":{"@type":"SearchAction","target":"https://www.esratmeer.com/?q={search_term_string}","query-input":"required name=search_term_string"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Do you offer bridal packages?","acceptedAnswer":{"@type":"Answer","text":"Yes — HD bridal makeup with lashes, draping, and a trial. Travel on request."}},
+    {"@type":"Question","name":"Do you work with beauty brands?","acceptedAnswer":{"@type":"Answer","text":"Yes — sponsored tutorials, reels, launches, and UGC. Media kit available."}}]}
+  </script>
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="container row">
+      <div class="row" style="display:flex;align-items:center;gap:12px">
+        <span class="brandLogo">Esrat Meer</span>
+      </div>
+      <div class="navlinks">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#shop">Shop</a>
+        <a href="#looks">Shoppable Looks</a>
+        <a href="#booking" class="btn ghost">Book</a>
+        <a href="https://www.youtube.com/@esratmeer" target="_blank" rel="noopener" class="btn primary">Subscribe</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero section">
+    <div class="container grid">
+      <div>
+        <span class="eyebrow">Bangladesh • Bridal & Beauty</span>
+        <h1 class="display">Signature <span style="color:var(--brand)">Bridal Glam</span> that photographs beautifully</h1>
+        <p class="lead">Makeup tutorials, bridal transformations, and curated product picks — everything you need for your big day and everyday glow.</p>
+        <div class="statbar">
+          <div class="stat"><span class="num" data-count="8470">0</span><small class="muted">Subscribers</small></div>
+          <div class="stat"><span class="num" data-count="140">0</span><small>Videos</small></div>
+          <div class="stat"><span class="num" data-count="3084400">0</span><small>Views</small></div>
+        </div>
+        <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn primary" href="#booking">Book Your Date</a>
+          <a class="btn" href="#portfolio">See Portfolio</a>
+        </div>
+      </div>
+      <div class="heroCard reveal">
+        <div class="top">
+          <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1400&q=70" alt="Bridal makeup closeup" width="1400" height="1050" loading="eager" fetchpriority="high">
+          <span class="ribbon">Before/After</span>
+        </div>
+        <div class="pad">
+          <div class="ba" id="ba1" style="aspect-ratio:4/3">
+            <img class="after" src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1200&q=70" alt="After makeup">
+            <img class="before" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=70" alt="Before makeup">
+            <div class="handle"></div>
+            <input type="range" min="0" max="100" value="50" aria-label="Before After slider">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <div style="display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap">
+        <div>
+          <span class="pill">Portfolio</span>
+          <h2 style="margin:.6rem 0 0;font-family:'Playfair Display',serif">Selected Bridal Looks</h2>
+          <p class="lead">A few of my favorite transformations — from soft glam to bold editorial.</p>
+        </div>
+        <a class="btn" href="#booking">Book Now</a>
+      </div>
+      <div class="grid-3" style="margin-top:18px">
+        <article class="card hover reveal">
+          <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1200&q=70" alt="Soft glam bridal">
+          <div class="pad">
+            <strong>Soft Glam Bridal</strong>
+            <p class="lead" style="font-size:.98rem">Skin-first base, peach flush, glossed lips.</p>
+          </div>
+        </article>
+        <article class="card hover reveal">
+          <img src="https://images.unsplash.com/photo-1556228453-efd1bbfc91c2?auto=format&fit=crop&w=1200&q=70" alt="Sangeet color glam">
+          <div class="pad">
+            <strong>Sangeet Color Pop</strong>
+            <p class="lead" style="font-size:.98rem">Sparkle lids, liner, and cherry stain.</p>
+          </div>
+        </article>
+        <article class="card hover reveal">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1200&q=70" alt="Cut crease">
+          <div class="pad">
+            <strong>Classic Cut Crease</strong>
+            <p class="lead" style="font-size:.98rem">Defined eyes, longwear base, matte lip.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOP FEATURED -->
+  <section id="shop" class="section" style="background:linear-gradient(180deg,rgba(216,174,126,.08),transparent 40%)">
+    <div class="container">
+      <div style="display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap">
+        <div>
+          <span class="pill">Shop</span>
+          <h2 style="margin:.6rem 0 0;font-family:'Playfair Display',serif">Curated Beauty Picks</h2>
+          <p class="lead">Creator-approved staples for bridal and camera days.</p>
+        </div>
+        <a class="btn ghost" href="#looks">Explore Looks</a>
+      </div>
+      <div class="grid-3" style="margin-top:18px">
+        <article class="card pad hover reveal">
+          <img src="https://images.unsplash.com/photo-1585386959984-a41552231658?auto=format&fit=crop&w=1000&q=70" alt="Soft Matte Lipstick">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px">
+            <div>
+              <strong>Soft Matte Lipstick — Rose Nude</strong><br>
+              <span class="price">৳990</span>
+            </div>
+            <a class="btn primary" href="#" aria-label="Buy Now">Buy</a>
+          </div>
+        </article>
+        <article class="card pad hover reveal">
+          <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=1000&q=70" alt="Glow Primer">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px">
+            <div>
+              <strong>Glow Primer — Radiance Base</strong><br>
+              <span class="price">৳1,450</span>
+            </div>
+            <a class="btn primary" href="#" aria-label="Buy Now">Buy</a>
+          </div>
+        </article>
+        <article class="card pad hover reveal">
+          <img src="https://images.unsplash.com/photo-1629198735660-58aebf79b5ae?auto=format&fit=crop&w=1000&q=70" alt="Liquid Liner">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px">
+            <div>
+              <strong>Liquid Liner — Ultra Black</strong><br>
+              <span class="price">৳790</span>
+            </div>
+            <a class="btn primary" href="#" aria-label="Buy Now">Buy</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOPPABLE LOOKS (inspired by top beauty sites) -->
+  <section id="looks" class="section">
+    <div class="container">
+      <span class="pill">Shoppable Looks</span>
+      <h2 style="margin:.6rem 0 0;font-family:'Playfair Display',serif">Get The Look</h2>
+      <p class="lead">Tap a look to see the exact products used — a pattern popular on leading beauty stores.</p>
+      <div class="grid-3" style="margin-top:18px">
+        <article class="card hover reveal">
+          <img src="https://images.unsplash.com/photo-1616394584738-fc6e612b5c09?auto=format&fit=crop&w=1200&q=70" alt="Dewy Bridal">
+          <div class="pad">
+            <strong>Dewy Bridal Base</strong>
+            <ul style="margin:.5rem 0 0;color:var(--muted);padding-left:18px">
+              <li>Glow Primer — Radiance</li>
+              <li>HD Foundation — Shade 220</li>
+              <li>Blush Balm — Petal</li>
+            </ul>
+          </div>
+        </article>
+        <article class="card hover reveal">
+          <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1200&q=70" alt="Cat-eye">
+          <div class="pad">
+            <strong>Classic Cat‑Eye</strong>
+            <ul style="margin:.5rem 0 0;color:var(--muted);padding-left:18px">
+              <li>Matte Palette — Neutrals</li>
+              <li>Liquid Liner — Ultra Black</li>
+              <li>Lengthening Mascara</li>
+            </ul>
+          </div>
+        </article>
+        <article class="card hover reveal">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1200&q=70" alt="Bold lip">
+          <div class="pad">
+            <strong>Bold Lip Moment</strong>
+            <ul style="margin:.5rem 0 0;color:var(--muted);padding-left:18px">
+              <li>Soft Matte Lipstick — Rose</li>
+              <li>Lip Liner — Brick</li>
+              <li>Glow Highlighter — Champagne</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="booking" class="section" style="background:linear-gradient(180deg,transparent,rgba(200,75,128,.06))">
+    <div class="container grid-2">
+      <div class="reveal">
+        <span class="pill">Booking</span>
+        <h2 style="margin:.6rem 0 0;font-family:'Playfair Display',serif">Secure Your Date</h2>
+        <p class="lead">Bridal, party, engagement, editorial. Limited dates available each month.</p>
+        <form id="form" class="card pad">
+          <label>Name<br><input required name="name" placeholder="Your name" style="width:100%;padding:.85rem 1rem;border-radius:12px;border:1px solid var(--edge)"></label>
+          <label style="display:block;margin-top:10px">Email<br><input required type="email" name="email" placeholder="you@example.com" style="width:100%;padding:.85rem 1rem;border-radius:12px;border:1px solid var(--edge)"></label>
+          <label style="display:block;margin-top:10px">Event Date<br><input required type="date" name="date" style="width:100%;padding:.85rem 1rem;border-radius:12px;border:1px solid var(--edge)"></label>
+          <label style="display:block;margin-top:10px">Message<br><textarea required name="message" rows="5" placeholder="Tell me about the look..." style="width:100%;padding:.85rem 1rem;border-radius:12px;border:1px solid var(--edge)"></textarea></label>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+            <button class="btn primary" type="submit">Request Booking</button>
+            <a class="btn" id="mailto" href="mailto:hello@esratmeer.com?subject=Booking%20Request">Email Instead</a>
+          </div>
+          <small class="lead" style="display:block;margin-top:8px">I typically reply within 24–48 hours.</small>
+        </form>
+      </div>
+      <div class="card pad reveal">
+        <strong>For Brands</strong>
+        <p class="lead">Sponsored content, reels, tutorials, UGC production, and event hosting. Media kit available.</p>
+        <a class="btn ghost" href="media-kit.pdf" target="_blank" rel="noopener">Download Media Kit</a>
+        <div style="height:14px"></div>
+        <strong>Social</strong>
+        <p class="lead">youtube.com/@esratmeer<br>instagram.com/esratmeer00<br>facebook.com/esratmeer</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>© <span id="y"></span> Esrat Meer • All rights reserved</footer>
+
+  <!-- JS (defer) -->
+  <script>
+    // animated numbers
+    const fmt=n=>n>999999?(n/1e6).toFixed(2)+'M':n>999?Math.round(n/1e3)+'K':n;
+    const nums=[...document.querySelectorAll('.num')];
+    const numObs=new IntersectionObserver((es,o)=>es.forEach(e=>{
+      if(!e.isIntersecting) return;
+      const el=e.target, target=+el.dataset.count; let cur=0, step=Math.ceil(target/60);
+      (function tick(){cur+=step; if(cur>=target){cur=target} el.textContent=fmt(cur); if(cur<target) requestAnimationFrame(tick)})();
+      o.unobserve(el);
+    }),{threshold:.8}); nums.forEach(n=>numObs.observe(n));
+
+    // reveal on scroll
+    const rev=[...document.querySelectorAll('.reveal')];
+    const rObs=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('show', e.isIntersecting)),{threshold:.15});
+    rev.forEach(el=>rObs.observe(el));
+
+    // before/after slider
+    const ba=document.getElementById('ba1');
+    const range=ba.querySelector('input'); const before=ba.querySelector('.before'); const handle=ba.querySelector('.handle');
+    const sync=()=>{ const v=+range.value; before.style.clipPath=`inset(0 ${100-v}% 0 0)`; handle.style.left=v+'%'; };
+    range.addEventListener('input',sync); sync();
+
+    // form fallback
+    document.getElementById('form').addEventListener('submit', e=>{e.preventDefault(); document.getElementById('mailto').click()});
+
+    // year
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
